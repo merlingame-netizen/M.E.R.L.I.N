@@ -595,3 +595,8 @@ Status protocol: `status/session.json`, `status/worker_{name}.json`
 ---
 
 *Updated: 2026-06-12 — CLAUDE.md v4.0 (R114 : canon unique BIBLE.md v2.0, 6 scènes, Gemma 4 natif, soak R109, 4 skills studio, legacy archivé)*
+
+## Coexistence avec Codex
+
+Lire AGENTS.md section 4 (verrou .agent-lock, fin de session, un seul agent a la fois). Regles et config restent definies ici.
+
