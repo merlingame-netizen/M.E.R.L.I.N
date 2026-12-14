@@ -325,7 +325,7 @@ merlin_train.jsonl
 .tmp-qvf/
 
 # Root-level misc files
-AGENTS.md
+.agent-lock
 add_admissions.mjs
 fix_admissions.mjs
 gen_email.mjs
