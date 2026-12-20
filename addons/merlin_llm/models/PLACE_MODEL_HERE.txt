@@ -1,9 +1,0 @@
-Place your GGUF model file here.
-
-Current model (Qwen 2.5-3B-Instruct):
-- qwen2.5-3b-instruct-q4_k_m.gguf  (DEFAULT — 2.0 GB, Q4_K_M quantization)
-
-Source: https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF
-Ollama: ollama pull qwen2.5-3b-instruct
-Chat template: ChatML (<|im_start|>/<|im_end|>)
-Context window: 32768 tokens
